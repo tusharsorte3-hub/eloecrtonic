@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electronics & Telecommunication Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+overflow-x:hidden;
+color:white;
+background:#000;
+}
+
+/* Animated Background */
+
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(-45deg,#00d4ff,#0f2027,#203a43,#2c5364,#00ffcc,#001f3f);
+background-size:600% 600%;
+animation:bg 15s ease infinite;
+z-index:-3;
+}
+
+@keyframes bg{
+
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+
+}
+
+/* Floating Circles */
+
+.circle{
+position:fixed;
+border-radius:50%;
+background:rgba(255,255,255,.08);
+animation:float 12s linear infinite;
+z-index:-2;
+}
+
+.circle:nth-child(1){
+width:250px;
+height:250px;
+left:-80px;
+top:120px;
+}
+
+.circle:nth-child(2){
+width:150px;
+height:150px;
+right:100px;
+top:80px;
+animation-duration:18s;
+}
+
+.circle:nth-child(3){
+width:300px;
+height:300px;
+right:-120px;
+bottom:-50px;
+animation-duration:25s;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px) rotate(0deg);
+}
+
+50%{
+transform:translateY(-50px) rotate(180deg);
+}
+
+100%{
+transform:translateY(0px) rotate(360deg);
+}
+
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:rgba(0,0,0,.25);
+backdrop-filter:blur(15px);
+z-index:999;
+}
+
+nav h2{
+color:#00ffff;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:.4s;
+}
+
+nav a:hover{
+color:#00ffff;
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:60px;
+
+}
+
+.hero h2{
+
+margin:15px;
+color:#00ffff;
+
+}
+
+.hero p{
+
+max-width:800px;
+line-height:1.8;
+
+}
+
+.btn{
+
+margin-top:30px;
+padding:15px 35px;
+border:none;
+background:#00ffff;
+color:black;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.1);
+
+}
+
+/* Sections */
+
+section{
+
+padding:90px 10%;
+
+}
+
+.title{
+
+text-align:center;
+font-size:42px;
+margin-bottom:40px;
+color:#00ffff;
+
+}
+
+/* Glass Cards */
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 0 30px cyan;
+
+}
+
+/* Skills */
+
+.skills{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+
+}
+
+.skill{
+
+padding:20px;
+text-align:center;
+background:rgba(255,255,255,.08);
+border-radius:15px;
+transition:.4s;
+
+}
+
+.skill:hover{
+
+background:cyan;
+color:black;
+
+}
+
+/* Footer */
+
+footer{
+
+text-align:center;
+padding:30px;
+background:rgba(0,0,0,.3);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<nav>
+
+<h2>ETC Portfolio</h2>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Tushar Sorte</h1>
+
+<h2><span id="typing"></span></h2>
+
+<p>
+
+Passionate Electronics & Telecommunication Engineering student interested in
+Embedded Systems, Arduino, IoT, Robotics, PCB Designing, Communication Systems,
+Microcontrollers, Artificial Intelligence, Wireless Networks and Automation.
+
+I enjoy building innovative electronics projects and continuously learning
+new technologies.
+
+</p>
+
+<a href="#projects">
+<button class="btn">View Projects</button>
+</a>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Education</h3>
+
+<p>
+
+Diploma in Electronics & Telecommunication Engineering.
+
+Interested in practical electronics, embedded programming,
+digital communication, and hardware design.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Career Objective</h3>
+
+<p>
+
+To become a skilled Electronics Engineer specializing in
+Embedded Systems, IoT, Automation, and Communication Technologies.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Interests</h3>
+
+<p>
+
+Arduino Projects<br>
+RFID Systems<br>
+Servo Automation<br>
+OLED Displays<br>
+Sensors<br>
+Microcontrollers<br>
+PCB Design<br>
+Internet of Things
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Arduino</div>
+<div class="skill">Embedded C</div>
+<div class="skill">IoT</div>
+<div class="skill">PCB Designing</div>
+<div class="skill">RFID</div>
+<div class="skill">ESP32</div>
+<div class="skill">Electronics</div>
+<div class="skill">Digital Electronics</div>
+<div class="skill">Communication Systems</div>
+<div class="skill">Microcontrollers</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>RFID Door Lock</h3>
+
+<p>
+
+Arduino based RFID Smart Door Lock using Servo Motor and OLED Display.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Emergency Light</h3>
+
+<p>
+
+Rechargeable Emergency LED Lighting System with Battery Backup.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Motion Detection System</h3>
+
+<p>
+
+PIR Sensor based Automatic Motor Control using Arduino.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Flex Sensor Control</h3>
+
+<p>
+
+Servo Motor Angle Control using Flex Sensor and Arduino.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>IoT Home Automation</h3>
+
+<p>
+
+Smart Home Automation using WiFi enabled Microcontrollers.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Wireless Communication</h3>
+
+<p>
+
+Research on RF Communication, GSM, Bluetooth and IoT Networking.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Email</h3>
+
+<p>tusharsorte3@gmail.com</p>
+
+</div>
+
+<div class="card">
+
+<h3>GitHub</h3>
+
+<p>github.com/yourusername</p>
+
+</div>
+
+<div class="card">
+
+<h3>LinkedIn</h3>
+
+<p>linkedin.com/in/yourname</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Tushar Sorte | Electronics & Telecommunication Portfolio
+
+</footer>
+
+<script>
+
+const words=[
+"Electronics Engineer",
+"Arduino Developer",
+"IoT Enthusiast",
+"Embedded Systems Learner",
+"PCB Designer",
+"Communication Technology Student"
+];
+
+let i=0;
+let j=0;
+let current="";
+let isDeleting=false;
+
+function type(){
+
+current=words[i];
+
+if(!isDeleting){
+
+document.getElementById("typing").innerHTML=current.substring(0,j++);
+
+if(j>current.length){
+
+isDeleting=true;
+
+setTimeout(type,1000);
+
+return;
+
+}
+
+}else{
+
+document.getElementById("typing").innerHTML=current.substring(0,j--);
+
+if(j==0){
+
+isDeleting=false;
+
+i++;
+
+if(i==words.length){
+
+i=0;
+
+}
+
+}
+
+}
+
+setTimeout(type,isDeleting?60:120);
+
+}
+
+type();
+
+</script>
+
+</body>
+</html>
